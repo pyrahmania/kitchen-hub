@@ -1,4 +1,4 @@
-# PF1007L kitchen hub
+# kitchen hub
 
 Light kitchen screen for an AEEZO PF1007L photo frame. It shows a clock in Europe/London, York weather, Tado room temperatures, and the next shared calendar events.
 
